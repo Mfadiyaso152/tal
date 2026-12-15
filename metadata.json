@@ -1,0 +1,8 @@
+{
+  "name": "عيد ميلاد سعيد يا تالين",
+  "description": "موقع إهداء واحتفال تفاعلي فاخر بمناسبة عيد ميلاد تالين",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
